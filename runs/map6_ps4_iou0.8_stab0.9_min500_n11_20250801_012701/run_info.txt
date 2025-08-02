@@ -1,0 +1,4 @@
+Image: map6
+Parameters: ps4_iou0.8_stab0.9_min500
+Number of masks: 11
+Run time: 32.58 seconds

@@ -1,0 +1,4 @@
+Image: flattened_image
+Parameters: ps16_iou0.8_stab0.9_min300
+Number of masks: 182
+Run time: 89.92 seconds

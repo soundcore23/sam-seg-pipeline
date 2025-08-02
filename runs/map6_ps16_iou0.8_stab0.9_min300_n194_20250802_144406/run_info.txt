@@ -1,0 +1,4 @@
+Image: map6
+Parameters: ps16_iou0.8_stab0.9_min300
+Number of masks: 194
+Run time: 93.29 seconds
