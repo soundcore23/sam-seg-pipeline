@@ -1,0 +1,14 @@
+# Pipeline outputs
+sam_pipeline_runs/
+
+# Model weights
+models/*.pth
+
+# Python cache and temp files
+__pycache__/
+*.pkl
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
